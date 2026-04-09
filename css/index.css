@@ -1,0 +1,19 @@
+.navbar {
+    height: 100px;
+    padding: 0 10% 0 10%;
+    background-color: rgba(217, 215, 203);
+    color: rgba(75, 81, 67);
+}
+
+.navbar-brand {
+    font-family: "Allura", cursive;
+    font-weight: 500;
+    font-style:italic;
+    font-size: 6vh;
+    color: rgba(75, 81, 67);
+}
+
+.navbar-brand:hover {
+    color: white;
+}
+
