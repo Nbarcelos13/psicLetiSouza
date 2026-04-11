@@ -1,3 +1,8 @@
+#header {
+    height: 100px;
+    margin-bottom: 15px;
+}
+
 .navbar {
     height: 100px;
     padding: 0 10% 0 10%;
@@ -9,7 +14,7 @@
     font-family: "Allura", cursive;
     font-weight: 500;
     font-style:italic;
-    font-size: 6vh;
+    font-size: 50px;
     color: rgba(75, 81, 67);
 }
 
@@ -17,3 +22,11 @@
     color: white;
 }
 
+.logocrp{
+    text-align: center;
+    margin-top: -25px;
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 17.5px;
+}
